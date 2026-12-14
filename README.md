@@ -9,6 +9,18 @@ Still learning every day.
 
 ## 🔧 What I’m Working On
 
+- **khet** – farm field app with offline support and mandi prices  
+  https://github.com/pankajjjat/khet
+
+- **Sagar-DSR** – daily field report dashboard that exports A4 PDFs, works offline  
+  https://github.com/pankajjjat/Sagar-DSR
+
+- **mitti-art** – art site  
+  https://github.com/pankajjjat/mitti-art
+
+- **mandi-scraper** – daily mandi commodity prices from data.gov.in  
+  https://github.com/pankajjjat/mandi-scraper
+
 - **Dummy Payload Forge** – a fast dummy data generator  
   https://github.com/pankajjjat/Dummy-Data-Generator
 
