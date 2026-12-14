@@ -21,9 +21,6 @@ Still learning every day.
 - **mandi-scraper** – daily mandi commodity prices from data.gov.in  
   https://github.com/pankajjjat/mandi-scraper
 
-- **Dummy Payload Forge** – a fast dummy data generator  
-  https://github.com/pankajjjat/Dummy-Data-Generator
-
 - File organizers, automation scripts, small CLIs  
 - Exploring stock market automation & data tools  
 - Always experimenting with something new
